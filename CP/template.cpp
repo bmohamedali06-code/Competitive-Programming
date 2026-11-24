@@ -14,7 +14,8 @@ using pii = pair<int, int>;
 using pll = pair<ll, ll>;
 using vi = vector<int>;
 using vll = vector<ll>;
-
+using vpii = vector<pair<int, int>>;
+using vpll = vector<pair<ll, ll>>;
 // --- MACROS ---
 #define pb push_back
 #define eb emplace_back
